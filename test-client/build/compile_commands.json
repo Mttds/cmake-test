@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/root/test-client/build",
+  "command": "/usr/bin/c++  -isystem /root/test/build/install/include  -o CMakeFiles/client.dir/src/client.cpp.o -c /root/test-client/src/client.cpp",
+  "file": "/root/test-client/src/client.cpp",
+  "output": "CMakeFiles/client.dir/src/client.cpp.o"
+}
+]
